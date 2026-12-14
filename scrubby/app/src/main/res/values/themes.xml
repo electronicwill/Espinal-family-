@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Scrubby" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#0FB5AE</item>
+        <item name="android:colorPrimaryDark">#0A8F8A</item>
+        <item name="android:colorAccent">#0FB5AE</item>
+        <item name="android:windowBackground">#F2FBFA</item>
+        <item name="android:statusBarColor">#F2FBFA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Scrubby</string>
+    <string name="acc_label">Scrubby Deep Cache Clean</string>
+    <string name="acc_desc">Scrubby uses this only while you run a Deep Cache Clean. It opens each app\'s settings page and taps Clear cache for you, one app at a time. It does not read, save or send anything else.</string>
+</resources>
